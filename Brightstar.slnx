@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Brightstar.Api/Brightstar.Api.csproj" />
+  <Project Path="Brightstar.Database/Brightstar.Database.csproj" />
+  <Project Path="Brightstar.Domain/Brightstar.Domain.csproj" />
+  <Project Path="Brightstar.Models/Brightstar.Models.csproj" />
+  <Project Path="Brightstar.Shared/Brightstar.Shared.csproj" />
+  <Project Path="Brightstar.WebApp/Brightstar.WebApp.csproj" />
+</Solution>
