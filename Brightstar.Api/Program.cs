@@ -13,7 +13,7 @@ builder.Services.AddSwaggerGen();
 // Register DbContext
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlServer(
-        builder.Configuration.GetConnectionString("BrightstarConnection")));
+        builder.Configuration.GetConnectionString("DbConnection")));
 
 
 var app = builder.Build();
